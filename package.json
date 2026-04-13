@@ -31,6 +31,7 @@
   },
   "license": "MIT",
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.55.0",
     "js-yaml": "^4.1.1",
     "playwright": "^1.58.1"
   }
